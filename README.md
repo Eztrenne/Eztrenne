@@ -40,8 +40,8 @@ Autodidacta desde los 8 años. Ingeniero de Telecomunicación (Telemática), pas
 
 | Proyecto | Qué hace |
 |---|---|
-| [**Network Traffic Monitor**](https://github.com/Eztrenne/Network-Traffic-Monitor) | Dashboard de Power BI para detectar ataques ICMP/TCP Flood. Proyecto final del Data Analyst Program (Cívica), diseñado para escalar a redes reales. |
-| [**AI-Powered Local Business Outreach System**](https://github.com/Eztrenne/AI-Powered-Local-Business-Outreach-System) | Prospección y diagnóstico automatizados con n8n + Claude. Implantado en un negocio real y replicable a otros sectores. |
+| [**Monitor de Tráfico de Red**](https://github.com/Eztrenne/Monitor-Trafico-Red) | Dashboard de Power BI para detectar ataques ICMP/TCP Flood. Proyecto final del Data Analyst Program (Cívica), diseñado para escalar a redes reales. |
+| [**Sistema de Captación de Negocios Locales con IA**](https://github.com/Eztrenne/Captacion-Negocios-Locales-IA) | Prospección y diagnóstico automatizados con n8n + Claude. Implantado en un negocio real y replicable a otros sectores. |
 
 ---
 
