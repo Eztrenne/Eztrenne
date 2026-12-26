@@ -40,7 +40,7 @@ Autodidacta desde los 8 años. Ingeniero de Telecomunicación (Telemática), pas
 
 | Proyecto | Qué hace |
 |---|---|
-| [**Monitor de Tráfico de Red**](https://github.com/Eztrenne/Monitor-Trafico-Red) | Dashboard de Power BI para detectar ataques ICMP/TCP Flood. Proyecto final del Data Analyst Program (Cívica), diseñado para escalar a redes reales. |
+| [**Monitor de Tráfico de Red**](https://github.com/Eztrenne/Monitor-Trafico-Red) | Dashboard de Power BI para detectar ataques ICMP/TCP Flood. Proyecto final del curso de BI, Data Discovery y SQL (Cívica), diseñado para escalar a redes reales. |
 | [**Sistema de Captación de Negocios Locales con IA**](https://github.com/Eztrenne/Captacion-Negocios-Locales-IA) | Prospección y diagnóstico automatizados con n8n + Claude. Implantado en un negocio real y replicable a otros sectores. |
 
 ---
@@ -49,7 +49,7 @@ Autodidacta desde los 8 años. Ingeniero de Telecomunicación (Telemática), pas
 
 - **CCNA v7** · Módulos 1–3 (ITN, SRWE, ENSA) — Cisco, 2023
 - **Introduction to Cybersecurity** — Cisco, 2025
-- **Data Analyst Program** — Cívica, 2026
+- **Curso de BI, Data Discovery y SQL** (156 h) — Cívica, 2026
 - **CCNP Enterprise** — en curso
 - **Pentester Path** — Hack The Box, en curso
 
@@ -57,7 +57,7 @@ Autodidacta desde los 8 años. Ingeniero de Telecomunicación (Telemática), pas
 
 ## 🌐 Idiomas
 
-Español (nativo) · Inglés C1 · Francés B1 (preparando B2) · Alemán B1 (preparando B2) · Italiano B1 · Chino mandarín (aprendiendo)
+Español (nativo) · Inglés B2 (preparando C1) · Francés B1 (preparando B2) · Alemán B1 (preparando B2) · Italiano B1 · Chino mandarín (aprendiendo)
 
 ---
 
