@@ -1,73 +1,81 @@
 <div align="center">
 
-# ⚡ Eztrenne
+# ⚡ Luis Choque (Eztrenne)
 
-### Telecommunication Technologies Engineer • NOC Engineer • Data & Cybersecurity Enthusiast
+### Ingeniero de Telecomunicación · International Sales Engineer en Encore
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Network+Operations+%26+Monitoring;Telecommunications+%7C+Data+Analytics+%7C+Cybersecurity;Building+Secure+and+Scalable+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=C0623F&center=true&vCenter=true&width=700&lines=Ventas+t%C3%A9cnicas+internacionales;Redes+%C2%B7+Datos+%C2%B7+Ciberseguridad;IA+y+automatizaci%C3%B3n" />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://eztrenne.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/luis-f-choque-paca-0b6324240/)
 
 </div>
 
 ---
 
-## 🧠 About Me
+## 🧠 Sobre mí
 
-Telecommunication Technologies Engineering specialist in **Telematics**, currently working as a **NOC Engineer** supporting **Vodafone’s network operations**.
+Autodidacta desde los 8 años. Ingeniero de Telecomunicación (Telemática), pasé de **NOC Engineer en Huawei** a **International Sales Engineer en Encore**. Me apasiona la intersección entre tecnología, finanzas, IA y automatización.
 
-I have hands-on experience in:
-
-- 📡 24/7 monitoring of **RAN** and **Transmission** environments  
-- 🌐 Managing multi-vendor infrastructures:
-  - Huawei
-  - Nokia
-  - Ericsson
-- 🚨 Proactive incident detection and resolution
-- 📈 Ensuring high service availability and operational stability
-
-Beyond telecommunications, I have a strong passion for **Data Analytics** and **Cybersecurity**.
+> La curiosidad es mi punto de partida; el aprendizaje continuo, mi filosofía; y la tecnología, mi herramienta para generar valor.
 
 ---
 
-## 📊 Data Analytics
+## 💼 Experiencia
 
-Practical experience working with:
+**International Sales Engineer · Encore** — nov. 2026 – actualidad
+- Operaciones técnico-comerciales internacionales: nexo entre clientes y fabricantes de EE. UU., Japón, Alemania, Reino Unido…
+- Negociación internacional y selección de proveedores.
+- Propuestas técnico-económicas.
+- Coordinación de proyectos y cadena de suministro.
 
-- Power BI
-- Looker
-- Snowflake
-
-Focused on:
-- Data visualization
-- Operational insights
-- KPI monitoring
-- Data-driven decision making
-
----
-
-## 🔐 Cybersecurity Journey
-
-Currently strengthening my cybersecurity skills through:
-
-### 🧩 Hack The Box (HTB)
-
-Areas of focus:
-- Network Security
-- Vulnerability Analysis
-- Ethical Hacking Methodologies
-- Offensive Security Fundamentals
+**Junior Consultant · NOC Service for Vodafone (1L) · Huawei** — jun. 2025 – jul. 2026
+- Monitorización 24/7 de RAN y Transmisión multivendor (Huawei, Nokia, Ericsson).
+- Resolución de incidencias de primer nivel y coordinación con técnicos de campo.
+- Elaboración de guías y procedimientos; cumplimiento de SLA.
 
 ---
 
-## ⚙️ Technologies & Tools
+## 🚀 Proyectos destacados
+
+| Proyecto | Qué hace |
+|---|---|
+| [**Network Traffic Monitor**](https://github.com/Eztrenne/Network-Traffic-Monitor) | Dashboard de Power BI para detectar ataques ICMP/TCP Flood. Proyecto final del Data Analyst Program (Cívica), diseñado para escalar a redes reales. |
+| [**AI-Powered Local Business Outreach System**](https://github.com/Eztrenne/AI-Powered-Local-Business-Outreach-System) | Prospección y diagnóstico automatizados con n8n + Claude. Implantado en un negocio real y replicable a otros sectores. |
+
+---
+
+## 🎓 Credenciales
+
+- **CCNA v7** · Módulos 1–3 (ITN, SRWE, ENSA) — Cisco, 2023
+- **Introduction to Cybersecurity** — Cisco, 2025
+- **Data Analyst Program** — Cívica, 2026
+- **CCNP Enterprise** — en curso
+- **Pentester Path** — Hack The Box, en curso
+
+---
+
+## 🌐 Idiomas
+
+Español (nativo) · Inglés C1 · Francés B1 (preparando B2) · Alemán B1 (preparando B2) · Italiano B1 · Chino mandarín (aprendiendo)
+
+---
+
+## ⚙️ Tecnologías
 
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python)
+![Pandas](https://img.shields.io/badge/Pandas-111827?style=for-the-badge&logo=pandas)
 ![Power BI](https://img.shields.io/badge/PowerBI-111827?style=for-the-badge&logo=powerbi)
+![DAX](https://img.shields.io/badge/DAX-111827?style=for-the-badge&logo=microsoft)
+![Looker](https://img.shields.io/badge/Looker-111827?style=for-the-badge&logo=looker)
 ![Snowflake](https://img.shields.io/badge/Snowflake-111827?style=for-the-badge&logo=snowflake)
+![n8n](https://img.shields.io/badge/n8n-111827?style=for-the-badge&logo=n8n)
+![Claude](https://img.shields.io/badge/Claude-111827?style=for-the-badge&logo=anthropic)
+![Wireshark](https://img.shields.io/badge/Wireshark-111827?style=for-the-badge&logo=wireshark)
 ![Cisco](https://img.shields.io/badge/Cisco-111827?style=for-the-badge&logo=cisco)
 ![Linux](https://img.shields.io/badge/Linux-111827?style=for-the-badge&logo=linux)
-![Wireshark](https://img.shields.io/badge/Wireshark-111827?style=for-the-badge&logo=wireshark)
 ![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git)
 ![Hack The Box](https://img.shields.io/badge/HackTheBox-111827?style=for-the-badge&logo=hackthebox)
 
@@ -75,25 +83,12 @@ Areas of focus:
 
 ---
 
-## 🚀 Current Focus
-
-- 📡 Telecommunications & Network Operations
-- 📊 Data Analytics & Visualization
-- 🔐 Cybersecurity & Ethical Hacking
-- 🧠 Continuous Learning & Automation
-
----
-
-## 💡 Mindset
-
-> Proactive and results-driven professional with the ability to perform under pressure, adapt quickly to dynamic environments, and continuously seek improvement.
-
-Passionate about leveraging **telecommunications**, **data**, and **security** to build efficient, scalable, and reliable solutions.
-
----
+## 📬 Contacto
 
 <div align="center">
 
-### ⚡ “Turning network data into operational intelligence.”
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://eztrenne.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/luis-f-choque-paca-0b6324240/)
+[![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github)](https://github.com/Eztrenne)
 
 </div>
